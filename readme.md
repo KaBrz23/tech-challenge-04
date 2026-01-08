@@ -190,8 +190,14 @@ tech-challenge-04/
 * A API busca automaticamente os dados mais recentes da ação NVDA
 * O modelo é carregado no momento da requisição
 
-## 👨‍💻 Autor
+## 👨‍💻 Autores
+
+**Gabriel Fernandes**
+
+**Jean Franco do Nascimento**
 
 **Kauê Fernandes Braz**
-FIAP – Pós Tech
-Tech Challenge – Fase 04
+
+**Kaue Matheus Santana**
+
+**Thomas Nícolas de Melo Mendonça**
